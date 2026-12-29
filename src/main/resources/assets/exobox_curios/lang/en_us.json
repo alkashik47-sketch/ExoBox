@@ -1,0 +1,8 @@
+{
+  "curios.identifier.exobox": "Exo Box",
+  "key.exobox.toggle_vehicle": "Summon / dismiss Exo Box",
+  "message.exobox.flight_mode": "Flight mode: %s",
+  "message.exobox.speed.precision": "Precision",
+  "message.exobox.speed.normal": "Normal",
+  "message.exobox.speed.fast": "High speed"
+}

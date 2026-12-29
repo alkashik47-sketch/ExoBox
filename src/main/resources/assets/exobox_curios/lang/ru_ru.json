@@ -1,0 +1,8 @@
+{
+  "curios.identifier.exobox": "Экзо-бокс",
+  "key.exobox.toggle_vehicle": "Вызвать / убрать Экзо-бокс",
+  "message.exobox.flight_mode": "Режим полёта: %s",
+  "message.exobox.speed.precision": "Точный",
+  "message.exobox.speed.normal": "Обычный",
+  "message.exobox.speed.fast": "Ускоренный"
+}

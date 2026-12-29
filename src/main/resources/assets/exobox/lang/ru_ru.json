@@ -1,0 +1,22 @@
+{
+  "item.exobox.exo_box": "Экзо-бокс",
+  "item.exobox.exo_prism": "Экзо-призма",
+
+  "entity.exobox.exo_box": "Экзо-бокс",
+
+  "itemGroup.exobox.example_tab": "Экзо-бокс",
+
+  "key.categories.exobox": "Экзо-бокс",
+  "key.exobox.descend": "Спуск",
+  "key.exobox.toggle_speed": "Переключить скорость полёта",
+
+  "block.exobox.example_block": "Тестовый блок",
+  "item.exobox.example_item": "Тестовый предмет",
+  "tooltip.exobox.exo_box.line1": "Высокотехнологичное летающее кресло",
+  "tooltip.exobox.exo_box.line2": "Из другого мира переоборудованное под этот",
+  "tooltip.exobox.exo_box.flavor": "Геймер в зоне комфорта - опасный геймер",
+
+  "tooltip.exobox.exo_prism.line1": "Энергетический кристалл",
+  "tooltip.exobox.exo_prism.line2": "Содержащий энергию звезды Незера",
+  "tooltip.exobox.exo_prism.flavor": "На её поверхности мерцают фрактальные энергии"
+}

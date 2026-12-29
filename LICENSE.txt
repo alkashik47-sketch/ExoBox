@@ -1,0 +1,9 @@
+Copyright (c) 2026 unknown_alkash.
+
+All Rights Reserved.
+
+The ExoBox source code is publicly available for reference and educational purposes.
+
+Unauthorized redistribution, modification for redistribution, reuploading, or commercial use of the original project materials is prohibited without prior permission from the copyright holder, except as permitted by applicable law or the GitHub Terms of Service.
+
+Third-party components and materials remain subject to their respective licenses and copyright notices.

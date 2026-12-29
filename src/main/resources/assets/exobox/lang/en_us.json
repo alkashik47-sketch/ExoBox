@@ -1,0 +1,22 @@
+{
+  "item.exobox.exo_box": "Exo Box",
+  "item.exobox.exo_prism": "Exo Prism",
+
+  "entity.exobox.exo_box": "Exo Box",
+
+  "itemGroup.exobox.example_tab": "Exo Box",
+
+  "key.categories.exobox": "Exo Box",
+  "key.exobox.descend": "Descend",
+  "key.exobox.toggle_speed": "Toggle Flight Speed",
+
+  "block.exobox.example_block": "Example Block",
+  "item.exobox.example_item": "Example Item",
+  "tooltip.exobox.exo_box.line1": "A high-tech flying chair",
+  "tooltip.exobox.exo_box.line2": "Repurposed from another world for this one",
+  "tooltip.exobox.exo_box.flavor": "A comfortable gamer is a dangerous gamer",
+
+  "tooltip.exobox.exo_prism.line1": "A powerful energy crystal",
+  "tooltip.exobox.exo_prism.line2": "Contains the energy of a Nether Star",
+  "tooltip.exobox.exo_prism.flavor": "Fractal energies shimmer across its surface"
+}

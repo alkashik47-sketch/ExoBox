@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "PPP",
+    "PPP",
+    "CIC"
+  ],
+  "key": {
+    "P": {
+      "item": "exobox:exo_prism"
+    },
+    "C": {
+      "item": "minecraft:copper_ingot"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    }
+  },
+  "result": {
+    "item": "exobox:exo_box",
+    "count": 1
+  }
+}
