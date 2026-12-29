@@ -25,7 +25,7 @@ Run `gradlew.bat build` on Windows or `./gradlew build` on Linux and macOS.
 
 The compiled JAR will be available in the `build/libs` directory.
 
-## Download
+##Mod on CurseForge
 
 [ExoBox on CurseForge](https://www.curseforge.com/minecraft/mc-mods/exobox)
 
